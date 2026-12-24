@@ -8,6 +8,11 @@
 
 ## Live demo
 
+
+![Live screenshot of MainCrafts Landing Page](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/maincrafts-landing/)
+
 [Open MainCrafts landing-page demo](https://kalyan870.github.io/maincrafts-landing/)
 
 This is a static internship exercise. Placeholder company statistics, contact details, and social links are sample content; its contact form is not connected to a service.
